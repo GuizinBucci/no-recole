@@ -23,3 +23,13 @@
 # print(media)
 
 # 3
+maior = 0
+menor = 0
+numero = 0
+while numero != 0:
+    valor = int(input("digite um valor: "))
+    if maior > numero > menor:
+        print(maior)
+        print(menor)
+    else:
+        print("numero não valido")
